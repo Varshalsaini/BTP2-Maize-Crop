@@ -36,3 +36,4 @@ app/*.iml
 Thumbs.db
 .env
 .env.*
+!.env.example
