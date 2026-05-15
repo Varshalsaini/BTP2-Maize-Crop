@@ -1,0 +1,36 @@
+# Root .gitignore for BTP2 Project
+
+# --- Python / FastAPI (Server) ---
+server/venv/
+server/__pycache__/
+server/*.pyc
+server/*.db
+server/*.db-shm
+server/*.db-wal
+server/uploads/
+
+# --- Flutter / Android / iOS (App) ---
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.metadata
+app/build/
+app/android/local.properties
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+app/ios/Flutter/Generated.xcconfig
+app/ios/Flutter/flutter_export_environment.sh
+app/ios/Flutter/App.framework
+app/ios/Flutter/Flutter.framework
+app/ios/Flutter/Flutter.podspec
+app/pubspec.lock
+app/*.iml
+
+# --- IDEs and OS ---
+.idea/
+.vscode/
+*.swp
+*.log
+.DS_Store
+Thumbs.db

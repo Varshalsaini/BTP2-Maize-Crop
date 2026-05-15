@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+numpy
+pydantic
+python-multipart
+sqlalchemy
+passlib
+bcrypt==3.2.0
+inference-sdk
+google-genai
+Pillow

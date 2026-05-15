@@ -1,0 +1,994 @@
+{
+    "export_date": "2026-05-14T09:49:48.629770",
+    "total_images": 28,
+    "data": [
+        {
+            "image_id": 1,
+            "file_name": "7c069391005147818f91b92b6849ad11.jpg",
+            "uploader": "hajaj",
+            "annotations": [
+                {
+                    "coords": "0.434,0.175,0.501,0.374",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 0.0,
+                "longitude": 0.0
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 2,
+            "file_name": "dbe28f0f639a4adea42898b53b3971e3.jpg",
+            "uploader": "hajaj",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                },
+                {
+                    "coords": "0.696,0.029,0.788,0.148",
+                    "label": "d"
+                }
+            ],
+            "location": {
+                "latitude": 0.0,
+                "longitude": 0.0
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 3,
+            "file_name": "b13eecc563924c4c82670ffee2ef5db4.jpg",
+            "uploader": "hajaj",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.599,0.099",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                },
+                {
+                    "coords": "0.713,0.085,0.778,0.141",
+                    "label": "d"
+                }
+            ],
+            "location": {
+                "latitude": 0.0,
+                "longitude": 0.0
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 4,
+            "file_name": "e7604a33a9f644c09cc66fb997f134c6.jpg",
+            "uploader": "hajaj",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686393,
+                "longitude": 76.4671561
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 5,
+            "file_name": "8c5be0c8accd4b43b03598167cb50519.jpg",
+            "uploader": "hajaj",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686244,
+                "longitude": 76.4671766
+            },
+            "metadata": {
+                "caption": "Varshal",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 6,
+            "file_name": "c33b136fefcc4697854977d9ba9de56b.jpg",
+            "uploader": "hajaj",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686436,
+                "longitude": 76.467175
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 7,
+            "file_name": "9ae8339d08da4998819dfdbecb78b9bf.jpg",
+            "uploader": "hajaj",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686361,
+                "longitude": 76.4671639
+            },
+            "metadata": {
+                "caption": "varshal",
+                "description": "wor"
+            }
+        },
+        {
+            "image_id": 8,
+            "file_name": "47f119a27b104eb8815df140491dfec3.jpg",
+            "uploader": "heje",
+            "annotations": [
+                {
+                    "coords": "0.434,0.175,0.501,0.374",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 0.0,
+                "longitude": 0.0
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 9,
+            "file_name": "fdc7852033264b75a488a0570bc585ea.jpg",
+            "uploader": "heje",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                },
+                {
+                    "coords": "0.696,0.029,0.788,0.148",
+                    "label": "d"
+                }
+            ],
+            "location": {
+                "latitude": 0.0,
+                "longitude": 0.0
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 10,
+            "file_name": "41c188fad4614e0f86bd0374d186cce6.jpg",
+            "uploader": "heje",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.599,0.099",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                },
+                {
+                    "coords": "0.713,0.085,0.778,0.141",
+                    "label": "d"
+                }
+            ],
+            "location": {
+                "latitude": 0.0,
+                "longitude": 0.0
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 11,
+            "file_name": "7bcf1b1382d8460fb60fc33564a06055.jpg",
+            "uploader": "heje",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686393,
+                "longitude": 76.4671561
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 12,
+            "file_name": "1a10360ead074ef8a2c38e57554badab.jpg",
+            "uploader": "heje",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686244,
+                "longitude": 76.4671766
+            },
+            "metadata": {
+                "caption": "Varshal",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 13,
+            "file_name": "3e1637933e8c42578d3c3707726aac51.jpg",
+            "uploader": "heje",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686436,
+                "longitude": 76.467175
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 14,
+            "file_name": "1711b2f4b42246ef9ef8a38ef9651efd.jpg",
+            "uploader": "heje",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686361,
+                "longitude": 76.4671639
+            },
+            "metadata": {
+                "caption": "varshal",
+                "description": "wor"
+            }
+        },
+        {
+            "image_id": 15,
+            "file_name": "084f8baad48148009e0bd39f1d0e7fc5.jpg",
+            "uploader": "heje",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.968643,
+                "longitude": 76.4671573
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 16,
+            "file_name": "ea3ac406eae5454b94fbd8416ae42548.jpg",
+            "uploader": "Varshal",
+            "annotations": [
+                {
+                    "coords": "0.434,0.175,0.501,0.374",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 0.0,
+                "longitude": 0.0
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 17,
+            "file_name": "8d511930f848457a9b7f8a08c75d132d.jpg",
+            "uploader": "Varshal",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                },
+                {
+                    "coords": "0.696,0.029,0.788,0.148",
+                    "label": "d"
+                }
+            ],
+            "location": {
+                "latitude": 0.0,
+                "longitude": 0.0
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 18,
+            "file_name": "3dd541617bd64f29b9343c8db0c92c92.jpg",
+            "uploader": "Varshal",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.599,0.099",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                },
+                {
+                    "coords": "0.713,0.085,0.778,0.141",
+                    "label": "d"
+                }
+            ],
+            "location": {
+                "latitude": 0.0,
+                "longitude": 0.0
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 19,
+            "file_name": "6a433fa0501a4359ba76d98b8e510b94.jpg",
+            "uploader": "Varshal",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686393,
+                "longitude": 76.4671561
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 20,
+            "file_name": "147f231171ff4edb862e704e74a5b74e.jpg",
+            "uploader": "Varshal",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686244,
+                "longitude": 76.4671766
+            },
+            "metadata": {
+                "caption": "Varshal",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 21,
+            "file_name": "761a9ed784b144da9f532c76c1558238.jpg",
+            "uploader": "Varshal",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686436,
+                "longitude": 76.467175
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 22,
+            "file_name": "3a0768f9cb414bba856e1ef437dd42d4.jpg",
+            "uploader": "Varshal",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686361,
+                "longitude": 76.4671639
+            },
+            "metadata": {
+                "caption": "varshal",
+                "description": "wor"
+            }
+        },
+        {
+            "image_id": 23,
+            "file_name": "36eee670e9fd4c159988afbc06f5332d.jpg",
+            "uploader": "Varshal",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.968643,
+                "longitude": 76.4671573
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 24,
+            "file_name": "19427f4732564582af64e7c7d6545b2c.jpg",
+            "uploader": "Varshal",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686418,
+                "longitude": 76.4671591
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 25,
+            "file_name": "bfa1108455dc4ffe9ff132ea6507b590.jpg",
+            "uploader": "Ajay",
+            "annotations": [
+                {
+                    "coords": "0.430,0.180,0.497,0.380",
+                    "label": "disease 84%"
+                },
+                {
+                    "coords": "0.513,0.786,0.626,0.983",
+                    "label": "disease 82%"
+                },
+                {
+                    "coords": "0.324,0.212,0.379,0.318",
+                    "label": "disease 76%"
+                },
+                {
+                    "coords": "0.557,0.044,0.604,0.098",
+                    "label": "disease 41%"
+                },
+                {
+                    "coords": "0.296,0.463,0.681,0.696",
+                    "label": "disease 40%"
+                },
+                {
+                    "coords": "0.651,0.046,0.802,0.161",
+                    "label": "haha"
+                }
+            ],
+            "location": {
+                "latitude": 30.9688035,
+                "longitude": 76.4674495
+            },
+            "metadata": {
+                "caption": "pic w",
+                "description": "xyz"
+            }
+        },
+        {
+            "image_id": 26,
+            "file_name": "540fe7a78ede402cbc60dd2063aaa18d.jpg",
+            "uploader": "Varsha",
+            "annotations": [
+                {
+                    "coords": "0.264,0.234,0.330,0.338",
+                    "label": "disease 77%"
+                },
+                {
+                    "coords": "0.331,0.445,0.393,0.509",
+                    "label": "disease 64%"
+                },
+                {
+                    "coords": "0.223,0.108,0.315,0.218",
+                    "label": "disease 59%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686417,
+                "longitude": 76.4671329
+            },
+            "metadata": {
+                "caption": "",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 27,
+            "file_name": "942cc80c597d4b639552551d2246e8af.jpg",
+            "uploader": "Var",
+            "annotations": [
+                {
+                    "coords": "0.004,0.242,0.992,0.937",
+                    "label": "disease 40%"
+                }
+            ],
+            "location": {
+                "latitude": 30.9686515,
+                "longitude": 76.4671389
+            },
+            "metadata": {
+                "caption": "disease ",
+                "description": ""
+            }
+        },
+        {
+            "image_id": 28,
+            "file_name": "276a1817aa8e4048bc3012a5c75ebc05.jpg",
+            "uploader": "rajey",
+            "annotations": [
+                {
+                    "coords": "0.681,0.001,0.749,0.105",
+                    "label": "disease 77%"
+                },
+                {
+                    "coords": "0.392,0.855,0.586,0.970",
+                    "label": "disease 63%"
+                },
+                {
+                    "coords": "0.772,0.214,0.892,0.373",
+                    "label": "disease 61%"
+                },
+                {
+                    "coords": "0.456,0.304,0.553,0.449",
+                    "label": "disease 45%"
+                },
+                {
+                    "coords": "0.470,0.452,0.611,0.551",
+                    "label": "disease 40%"
+                },
+                {
+                    "coords": "0.232,0.366,0.359,0.517",
+                    "label": "disease"
+                }
+            ],
+            "location": {
+                "latitude": 30.9687715,
+                "longitude": 76.4756038
+            },
+            "metadata": {
+                "caption": "dis",
+                "description": "na"
+            }
+        }
+    ]
+}
