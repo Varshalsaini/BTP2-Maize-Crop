@@ -9,3 +9,4 @@ bcrypt==3.2.0
 inference-sdk
 google-genai
 Pillow
+python-dotenv

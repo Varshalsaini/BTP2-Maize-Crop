@@ -16,14 +16,18 @@ import tempfile
 from google import genai
 from datetime import datetime
 from typing import List, Optional
+from dotenv import load_dotenv
+
+# Load environment variables
+load_dotenv()
 
 # Configure Gemini Client (New SDK)
-GENI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyBpJby6JyP-IsWGLNtPl3MX4gzP4Tkwbxo")
-client_gemini = genai.Client(api_key=GENI_API_KEY)
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+client_gemini = genai.Client(api_key=GEMINI_API_KEY)
 
 ROBOFLOW_CLIENT = InferenceHTTPClient(
     api_url="https://serverless.roboflow.com",
-    api_key="q6uAc9aLMSQoQVBlYe8C"
+    api_key=os.getenv("ROBOFLOW_API_KEY")
 )
 
 import models, database
